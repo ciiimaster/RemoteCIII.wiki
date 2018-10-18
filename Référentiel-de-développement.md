@@ -1,0 +1,1 @@
+Voici les principales règle pour le dévelopement
